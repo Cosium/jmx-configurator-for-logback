@@ -22,10 +22,8 @@ enum ModelMBeanOperationInfos {
   private ModelMBeanOperationInfo parseFrom(Method method) {
     MBeanParameterInfo[] parameterInfos =
         Stream.of(method.getParameters())
-            .map(
-                parameter ->
-                    new MBeanParameterInfo(
-                        parameter.getName(), parameter.getType().getName(), null))
+            .map(parameter ->
+                new MBeanParameterInfo(parameter.getName(), parameter.getType().getName(), null))
             .toArray(MBeanParameterInfo[]::new);
 
     boolean isSetter = method.getName().startsWith("set");
