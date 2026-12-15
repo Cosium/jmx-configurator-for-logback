@@ -46,10 +46,10 @@ class JMXConfiguratorTest {
     configurator.doConfigure(
         new ByteArrayInputStream(
             """
-                    <configuration debug="true">
-                      <contextName>test</contextName>
-                    </configuration>
-                    """
+            <configuration debug="true">
+              <contextName>test</contextName>
+            </configuration>
+            """
                 .getBytes(StandardCharsets.UTF_8)));
     latch.await();
 

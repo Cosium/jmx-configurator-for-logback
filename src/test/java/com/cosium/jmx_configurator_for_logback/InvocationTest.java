@@ -98,9 +98,7 @@ class InvocationTest {
 
     assertThat(result).isInstanceOf(List.class);
     assertThat((List<String>) result)
-        .anyMatch(
-            s ->
-                s.contains(
-                    "Starting com.cosium.jmx_configurator_for_logback.JMXConfiguratorSession"));
+        .anyMatch(s ->
+            s.contains("Starting com.cosium.jmx_configurator_for_logback.JMXConfiguratorSession"));
   }
 }
